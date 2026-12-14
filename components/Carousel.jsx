@@ -515,7 +515,20 @@ export default function Carousel() {
       // rebuilding every texture mid-animation. Scaling the group costs
       // nothing and stays sharp — the glyphs are drawn at 2x display already.
       const k = fit * textK * (tight ? params.tightSplit : 1);
-      textGroup.scale.set(k, k, 1);
+      let textLeft = Infinity;
+      let textRight = -Infinity;
+      for (const glyph of textGroup.children) {
+        const halfWidth = Math.abs(glyph.scale.x) * 0.5;
+        textLeft = Math.min(textLeft, glyph.position.x - halfWidth);
+        textRight = Math.max(textRight, glyph.position.x + halfWidth);
+      }
+      const textWidth = textRight - textLeft;
+      const textPadding = Math.min(24, Math.max(20, viewW * 0.06));
+      const headingScale =
+        viewW <= 767 && textWidth > 0
+          ? Math.min(k, (viewW - 2 * textPadding) / textWidth)
+          : k;
+      textGroup.scale.set(headingScale, headingScale, 1);
 
       refitOpen();
     };
@@ -536,6 +549,28 @@ export default function Carousel() {
     // The glass lip's inner edge, in CSS px from the top of the window.
     const lipPx = () => (params.glass ? params.bandTop * viewH : 0);
 
+    const titleWidthCanvas = document.createElement("canvas");
+    const titleWidthContext = titleWidthCanvas.getContext("2d");
+    const measureTitleEm = () => {
+      if (!titleWidthContext) {
+        return Math.max(...PROJECTS.map((project) => project.name.length * 0.55));
+      }
+      titleWidthContext.font = `${params.textWeight} 100px "${params.textFont}", "${params.textFallback}", ui-sans-serif, system-ui, sans-serif`;
+      if ("letterSpacing" in titleWidthContext)
+        titleWidthContext.letterSpacing = "-3px";
+      return Math.max(
+        ...PROJECTS.map((project) => {
+          const width = titleWidthContext.measureText(project.name).width;
+          return (
+            ("letterSpacing" in titleWidthContext
+              ? width
+              : width - Math.max(0, project.name.length - 1) * 3) / 100
+          );
+        }),
+      );
+    };
+    let maxTitleEm = measureTitleEm();
+
     const titleVwNow = () => {
       const vw =
         params.titleSize *
@@ -547,7 +582,17 @@ export default function Carousel() {
       // Nothing sits above the name but the lip, which it keeps out of: type
       // in the bend reads as a fault, not an effect.
       const room = cardTop - gapPx - lipPx();
-      return Math.min(vw, Math.max(3, (room / viewW) * 100));
+      const verticalFit = Math.max(3, (room / viewW) * 100);
+      // The title remains one line for its ring-to-page flight. On phone and
+      // tablet widths, fit the longest project name inside the page's actual
+      // padded text column; desktop keeps the authored display size.
+      const mobilePadding = Math.min(24, Math.max(20, viewW * 0.06));
+      const horizontalFit =
+        viewW <= 767
+          ? ((viewW - mobilePadding * 2) / Math.max(1, maxTitleEm * viewW)) *
+            100
+          : vw;
+      return Math.min(vw, verticalFit, horizontalFit);
     };
 
     const openRect = { w: 1, h: 1, cx: 0, cy: 0, left: 0, top: 0 };
@@ -829,9 +874,11 @@ export default function Carousel() {
         listEl.style.setProperty("--list-dim", `${params.listDim}`);
         // Follows the band rather than a CSS breakpoint, so it leaves exactly
         // when the block does.
-        listEl.style.display = tightNow ? "none" : "";
+        listEl.style.display = projectListVisible() ? "" : "none";
       }
     };
+
+    const projectListVisible = () => viewW > 767 && !tightNow;
 
     const styleMeta = () => {
       styleSite();
@@ -842,7 +889,7 @@ export default function Carousel() {
       const W = params.planeSize * planeK * g;
       const gap = (params.blockGap / 100) * viewW;
       const blockX = viewW * 0.5 + W * 0.5 + gap;
-      const colW = listEl && !tightNow ? listEl.offsetWidth : 0;
+      const colW = listEl && projectListVisible() ? listEl.offsetWidth : 0;
       const right = (params.metaRight / 100) * viewW;
       const blockW = viewW - right - (colW ? colW + gap * 0.6 : 0) - blockX;
       const cardTop = viewH * 0.5 - W / 1.5 / 2;
@@ -897,6 +944,15 @@ export default function Carousel() {
 
     resize();
     window.addEventListener("resize", onResize);
+    document.fonts
+      ?.load(`400 100px "${params.textFont}"`)
+      .then((loadedFonts) => {
+        if (disposed || loadedFonts.length === 0) return;
+        const measuredTitleEm = measureTitleEm();
+        if (Math.abs(measuredTitleEm - maxTitleEm) < 0.001) return;
+        maxTitleEm = measuredTitleEm;
+        onResize();
+      });
 
     /* ------------------------------------------------------- spin & input */
     const ringCentre = { x: 0, y: 0 };
@@ -3261,6 +3317,7 @@ export default function Carousel() {
       if (disposed || tl) return;
       splitText.build();
       wordSheet.build();
+      refit();
       styleMeta();
       replay();
     };
