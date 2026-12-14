@@ -122,7 +122,10 @@ export function buildAtlas(
   // set is three times the bytes for the entry to wait on.
   const dir = CELL_W <= SM_W ? "/sm/" : "/";
   const fetchInto = (i, priority) =>
-    loadImage(`${dir}${files[i]}`, priority)
+    loadImage(
+      /^https?:\/\//i.test(files[i]) ? files[i] : `${dir}${files[i]}`,
+      priority,
+    )
       .then((img) => paint(img, i))
       .catch((err) => console.warn("[atlas]", err.message))
       .finally(() => {
