@@ -16,10 +16,8 @@
 // short notes, set as a numbered row between the opening pictures and the
 // rest.
 //
-// All placeholder. The photographs are Unsplash stock (Unsplash License)
-// and the clips Mixkit stock (Mixkit Stock Video Free License), credited per
-// image in the README; every name, discipline, year and sentence here is
-// invented so the page has something to set. Replace the lot with your own.
+  // Existing local image and footage assignments stay paired with their
+  // original ring slots; the editorial copy below replaces the demo metadata.
 //
 // Chosen as sets, one shoot or one place per project: classic machines,
 // architecture, gardens and ruins in warm southern light, under one shared
@@ -27,7 +25,7 @@
 // other, so the rows run dark / light / mid, and the order walks a colour
 // wheel — reds, rose stone, gold, greens, desert, pool blue, silver, gold,
 // back to red — so any arc on screen is in one key.
-export const PROJECTS = [
+const SOURCE_PROJECTS = [
   {
     file: "rosso.webp",
     name: "Rosso",
@@ -905,5 +903,230 @@ export const PROJECTS = [
       "Staircases that turn on themselves, photographed from the top and from the bottom: the same idea worked in stone, iron and plaster.",
   },
 ];
+
+const EDITORIAL = [
+  {
+    name: "THE RUMBLING",
+    type: "Moving Image",
+    year: "2023",
+    blurb:
+      "A visual response to the Bree Street explosion in Cape Town. An exploration of an unexpected rupture in the everyday life of the city and the human realities surrounding the event.",
+    insights: [
+      { title: "Category", text: "Documentary / Editorial." },
+      { title: "Subject", text: "The Bree Street explosion in Cape Town." },
+      { title: "Focus", text: "An unexpected rupture in the everyday life of the city." },
+    ],
+  },
+  {
+    name: "GULUVA",
+    type: "AI Cinema",
+    year: "2025",
+    blurb:
+      "An exploration of sculptural form, African visual identity and imagined cultural expression.",
+    insights: [
+      { title: "Category", text: "AI Art / Sculpture / Cultural Narrative." },
+      { title: "Form", text: "Sculptural form." },
+      { title: "Focus", text: "African visual identity and imagined cultural expression." },
+    ],
+  },
+  {
+    name: "ANCESTRAL IDENTITY",
+    type: "Culture & Identity",
+    year: "2025",
+    blurb:
+      "An exploration of ancestry, cultural inheritance and the visual language of identity. The work considers the relationship between inherited histories and contemporary African self-representation.",
+    insights: [
+      { title: "Category", text: "AI Art / Culture & Identity." },
+      { title: "Memory", text: "Ancestry and cultural inheritance." },
+      { title: "Focus", text: "Inherited histories and contemporary African self-representation." },
+    ],
+  },
+  {
+    name: "CITYSCAPE",
+    type: "AI Cinema",
+    year: "2025",
+    blurb:
+      "A speculative African city, imagined through architecture, modernity and the possibility of future civilizations.",
+    insights: [
+      { title: "Future", text: "An alternative vision of the African city." },
+      { title: "Built world", text: "Architecture, modernity and possibility." },
+      { title: "Medium", text: "AI art / Afrofuturism." },
+    ],
+  },
+  {
+    name: "TRANSCENDENCE",
+    type: "AI Cinema",
+    year: "2025",
+    blurb:
+      "An exploration of transformation and perception, moving between the physical world and imagined existence.",
+    insights: [
+      { title: "Change", text: "Transformation as a way of seeing." },
+      { title: "Threshold", text: "Where physical reality gives way to the imagined." },
+      { title: "Medium", text: "AI art / experimental." },
+    ],
+  },
+  {
+    name: "MME MOTSWADI",
+    type: "Photography",
+    year: "",
+    blurb:
+      "A visual exploration of motherhood, womanhood and the significance of maternal identity.",
+    insights: [
+      { title: "Subject", text: "Motherhood and womanhood." },
+      { title: "Perspective", text: "The meaning carried by maternal identity." },
+      { title: "Form", text: "Portraiture / cultural narrative." },
+    ],
+  },
+  {
+    name: "UMAMA",
+    type: "Photography",
+    year: "2023",
+    blurb:
+      "An intimate study of motherhood, presence and the emotional language of portraiture.",
+    insights: [
+      { title: "Presence", text: "An intimate portrait of motherhood." },
+      { title: "Form", text: "Photography / portraiture." },
+      { title: "Language", text: "The emotional weight of a portrait." },
+    ],
+  },
+  {
+    name: "SPRINGBOK SERIES",
+    type: "Culture & Identity",
+    year: "2023",
+    blurb:
+      "A photographic series on South African rugby and the cultural symbolism surrounding the Springbok identity.",
+    insights: [
+      { title: "Sport", text: "South African rugby." },
+      { title: "Symbol", text: "The Springbok as a cultural identity." },
+      { title: "Form", text: "Photography / sport / culture." },
+    ],
+  },
+  {
+    name: "NEWFOUND FUTURE",
+    type: "AI Cinema",
+    year: "2023",
+    blurb:
+      "An inquiry into imagined futures, possibility and the evolving visual language of contemporary African creativity.",
+    insights: [
+      { title: "Possibility", text: "Futures not yet fixed." },
+      { title: "Imagination", text: "A space for new visual narratives." },
+      { title: "Medium", text: "AI art / speculative visuals." },
+    ],
+  },
+  {
+    name: "THE VALUE OF LIGHT",
+    type: "Photography",
+    year: "2023",
+    blurb:
+      "An investigation into light and shadow as the building blocks of photographic storytelling—and how illumination, contrast and composition shape an image’s emotional reading.",
+    insights: [
+      { title: "Light", text: "Illumination gives an image its atmosphere." },
+      { title: "Shadow", text: "Contrast shapes what remains unseen." },
+      { title: "Form", text: "Photography / experimental." },
+    ],
+  },
+  {
+    name: "SURFS UP",
+    type: "Photography",
+    year: "",
+    blurb:
+      "A playful study of movement, colour and the atmosphere of coastal life.",
+    insights: [
+      { title: "Movement", text: "The energy of the coast in motion." },
+      { title: "Colour", text: "A lively study of coastal colour." },
+      { title: "Form", text: "Photography / lifestyle." },
+    ],
+  },
+  {
+    name: "PURA VIDA",
+    type: "Photography",
+    year: "2023",
+    blurb:
+      "A photographic study of colour, atmosphere and the beauty found in everyday experience.",
+    insights: [
+      { title: "Atmosphere", text: "A feeling held in light and colour." },
+      { title: "Everyday", text: "Attention to ordinary experience." },
+      { title: "Form", text: "Photography / lifestyle." },
+    ],
+  },
+  {
+    name: "FROZE",
+    type: "Photography",
+    year: "2023",
+    blurb:
+      "An exploration of stillness, form and visual composition.",
+    insights: [
+      { title: "Stillness", text: "A moment held outside of motion." },
+      { title: "Form", text: "Shape and composition in balance." },
+      { title: "Medium", text: "Photography / experimental." },
+    ],
+  },
+  {
+    name: "COMMERCIAL & FASHION",
+    type: "Commercial & Creative Direction",
+    year: "",
+    blurb:
+      "A selection of fashion, portraiture and commissioned visual work, attentive to composition, styling, lighting and the relationship between subject and image.",
+    insights: [
+      { title: "Image", text: "Fashion, portraiture and commissioned work." },
+      { title: "Practice", text: "Composition, styling and lighting." },
+      { title: "Direction", text: "Creative direction for brands, publications and cultural projects." },
+    ],
+  },
+  {
+    name: "FILMMAKING REEL",
+    type: "Moving Image",
+    year: "",
+    blurb:
+      "Moving-image work produced through Eyeris Media Productions, bringing together cinematography, visual storytelling, direction and cinematic composition.",
+    insights: [
+      { title: "Production", text: "Eyeris Media Productions." },
+      { title: "Practice", text: "Cinematography and direction." },
+      { title: "Form", text: "Film / moving image." },
+    ],
+  },
+  {
+    name: "DOCUMENTARY WORK — SEBOKENG",
+    type: "Moving Image",
+    year: "",
+    blurb:
+      "Personal and documentary perspectives connected to Sebokeng: place, people, memory and the relationship between individual experience and collective identity.",
+    insights: [
+      { title: "Origin", text: "Sebokeng, Gauteng." },
+      { title: "Memory", text: "Personal histories within collective identity." },
+      { title: "Form", text: "Documentary / place / people." },
+    ],
+  },
+  {
+    name: "THE IMAGE IS A LANGUAGE.",
+    type: "Artist / About",
+    year: "",
+    blurb:
+      "Born and raised in Sebokeng, Thekiso Mokhele’s visual language is shaped by lived experience, cultural memory and imagination. Moving between photography, filmmaking and artificial intelligence, he approaches image-making as an extension of visual storytelling. His work examines how African identities are represented, remembered and imagined, moving between documentary observation and imagined realities. Rather than replacing artistic practice, AI is another dimension of image-making. He is director at Eyeris Media Productions and is represented by WORLDART Gallery. Reality is only the beginning.",
+    insights: [
+      { title: "Artist", text: "‘I stopped speaking and started creating, people heard my voice.’ ‘AI is another dimension because it references our world but creates what it interprets as us.’" },
+      { title: "Representation", text: "Represented by WORLDART Gallery in Cape Town. Works include Guluva, Ancestral Identity and Transcendence." },
+      { title: "Recognition", text: "Featured at the HEAT Winter Arts Festival 2025 at Alliance Française. Director at Eyeris Media Productions." }
+    ],
+  },
+  {
+    name: "LET’S MAKE SOMETHING THAT MATTERS.",
+    type: "Contact / Enquiries",
+    year: "",
+    blurb:
+      "For creative collaborations, commissions, exhibitions, visual direction, filmmaking and professional enquiries.",
+    contactUrl: "https://www.instagram.com/thekiso_mokhele/",
+    insights: [
+      { title: "Representation", text: "WORLDART Gallery, Cape Town." },
+      { title: "Production", text: "Eyeris Media Productions." },
+      { title: "Enquiries", text: "Creative collaborations, commissions, exhibitions, visual direction and filmmaking." },
+    ],
+  },
+];
+
+export const PROJECTS = SOURCE_PROJECTS.map((project, index) => ({
+  ...project,
+  ...EDITORIAL[index],
+}));
 
 export const IMAGE_FILES = PROJECTS.map((p) => p.file);
