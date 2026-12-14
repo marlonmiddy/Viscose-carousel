@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Viscose",
+  title: "Thekiso Mokhele — Visual Artist & Filmmaker",
   description:
-    "A portfolio carousel rendered as a single WebGL shader. Cards ride a ring and stretch into threads as they pull apart.",
+    "Thekiso Mokhele is a South African photographer, filmmaker and AI artist exploring identity, memory and imagined African futures. Reality is only the beginning.",
 };
 
 export default function RootLayout({ children }) {

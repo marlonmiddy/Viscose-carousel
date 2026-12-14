@@ -110,6 +110,7 @@ export default function Carousel() {
     insightRow: null,
     insightHeads: [],
     insightTexts: [],
+    contactLink: null,
     next: null,
     nextIdx: null,
     nextName: null,
@@ -1261,6 +1262,10 @@ export default function Carousel() {
       if (els.index) els.index.textContent = `${idx(cell)} / ${total}`;
       if (els.title) els.title.textContent = p.name;
       if (els.blurb) els.blurb.textContent = p.blurb ?? "";
+      if (els.contactLink) {
+        els.contactLink.hidden = !p.contactUrl;
+        if (p.contactUrl) els.contactLink.href = p.contactUrl;
+      }
 
       // The other pictures and clips: boxes in the DOM, planes in the shader,
       // set into the page's rhythm by their shapes. Their art is asked for
@@ -3911,6 +3916,25 @@ export default function Carousel() {
                   </div>
                 ))}
               </section>
+              <a
+                ref={(el) => {
+                  openTextRef.current.contactLink = el;
+                }}
+                data-gl="text"
+                className="mt-[5vh] block opacity-0"
+                style={{
+                  fontFamily: "var(--f-name)",
+                  fontSize: "var(--t-name)",
+                  fontWeight: "var(--w-name)",
+                  textDecoration: "none",
+                }}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Visit Thekiso Mokhele on Instagram"
+                hidden
+              >
+                Instagram — @thekiso_mokhele
+              </a>
             </div>
 
             {/* The way on: the next project's name at the size of this one's,
