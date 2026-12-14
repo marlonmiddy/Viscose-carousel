@@ -27,40 +27,35 @@
 // back to red — so any arc on screen is in one key.
 const SOURCE_PROJECTS = [
   {
-    file: "rosso.webp",
+    file: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_6079-wZ2VcXxFZAEaPxfGmWZzU7xFxgONr6.jpeg",
     name: "Rosso",
     type: "Photography",
     year: "2026",
     media: [
       {
-        src: "rosso-1.webp",
-        shape: "land",
-        caption: "Testarossa, in the shade",
-      },
-      {
-        src: "rosso-2.webp",
-        shape: "land",
-        caption: "Twelve cylinders",
-      },
-      {
-        src: "rosso-3.webp",
+        src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_6079-wZ2VcXxFZAEaPxfGmWZzU7xFxgONr6.jpeg",
         shape: "port",
-        caption: "A race car's wheel",
+        caption: "Models emerge through a fractured city street",
       },
       {
-        src: "rosso-4.webp",
+        src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_6082-6c6R8DXqwlj0KddKxN6P4gCYhDyCCf.jpeg",
         shape: "port",
-        caption: "F40, from above",
+        caption: "A fashion procession across broken asphalt",
       },
       {
-        src: "rosso-5.webp",
-        shape: "land",
-        caption: "In the garage",
-      },
-      {
-        src: "rosso-6.webp",
+        src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_6081-ueKY6vsDPaA1Y3QiuINdlE7S2hTISk.jpeg",
         shape: "port",
-        caption: "After dark",
+        caption: "A couple walks through the rupture",
+      },
+      {
+        src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_6080-k3rBqZCtAKcpZAZhofxWLsZYQ6Du2Y.jpeg",
+        shape: "port",
+        caption: "A model in red among the fractured road",
+      },
+      {
+        src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_6083-BHC3NMDRWHjBbPY9w8q5qiXKVoNDA7.jpeg",
+        shape: "port",
+        caption: "A solitary figure in a dark coat",
       },
     ],
     insights: [

@@ -1110,7 +1110,9 @@ export default function Carousel() {
     // frame it fills is drawn from no more pixels than they hold — a
     // phone's, whose atlas loaded those same copies, so this is a decode.
     const heroSrc = (file) =>
-      `${openRect.w * Math.min(window.devicePixelRatio || 1, 2) <= 768 ? "/sm/" : "/"}${file}`;
+      /^https?:\/\//i.test(file)
+        ? file
+        : `${openRect.w * Math.min(window.devicePixelRatio || 1, 2) <= 768 ? "/sm/" : "/"}${file}`;
 
     const loadHero = (cell) => {
       const gen = ++heroGen;
@@ -1254,7 +1256,13 @@ export default function Carousel() {
       // A phone's cells read the copies in /sm, cut to just cover them.
       const dir = cw <= 640 ? "/sm/" : "/";
       Promise.all(
-        items.map((m) => loadImage(`${dir}${m.src}`, "high").catch(() => null)),
+        items
+          .map((m) =>
+            loadImage(
+              /^https?:\/\//i.test(m.src) ? m.src : `${dir}${m.src}`,
+              "high",
+            ).catch(() => null),
+          ),
       ).then((imgs) => {
         if (disposed || gen !== moreGen) return;
         const canvas = document.createElement("canvas");

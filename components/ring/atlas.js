@@ -26,6 +26,7 @@ export const loadImage = (src, priority) =>
   new Promise((resolve, reject) => {
     const img = new Image();
     // Must be set before src or the request is already away.
+    if (/^https?:\/\//i.test(src)) img.crossOrigin = "anonymous";
     if (priority) img.fetchPriority = priority;
     img.onload = () => resolve(img);
     img.onerror = () => reject(new Error(`failed to load ${src}`));
@@ -121,7 +122,10 @@ export function buildAtlas(
   // set is three times the bytes for the entry to wait on.
   const dir = CELL_W <= SM_W ? "/sm/" : "/";
   const fetchInto = (i, priority) =>
-    loadImage(`${dir}${files[i]}`, priority)
+    loadImage(
+      /^https?:\/\//i.test(files[i]) ? files[i] : `${dir}${files[i]}`,
+      priority,
+    )
       .then((img) => paint(img, i))
       .catch((err) => console.warn("[atlas]", err.message))
       .finally(() => {
