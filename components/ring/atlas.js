@@ -26,6 +26,7 @@ export const loadImage = (src, priority) =>
   new Promise((resolve, reject) => {
     const img = new Image();
     // Must be set before src or the request is already away.
+    if (/^https?:\/\//i.test(src)) img.crossOrigin = "anonymous";
     if (priority) img.fetchPriority = priority;
     img.onload = () => resolve(img);
     img.onerror = () => reject(new Error(`failed to load ${src}`));
