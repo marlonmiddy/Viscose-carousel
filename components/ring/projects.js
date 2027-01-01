@@ -901,220 +901,220 @@ const SOURCE_PROJECTS = [
 
 const EDITORIAL = [
   {
-    name: "THE RUMBLING",
-    type: "Moving Image",
-    year: "2023",
+    name: "MONOLITH",
+    type: "Web Experience",
+    year: "2026",
     blurb:
-      "A visual response to the Bree Street explosion in Cape Town. An exploration of an unexpected rupture in the everyday life of the city and the human realities surrounding the event.",
+      "An immersive website for an architecture practice, built as one continuous walkthrough. Scrolling becomes movement: rooms, light and material rendered live in the browser.",
     insights: [
-      { title: "Category", text: "Documentary / Editorial." },
-      { title: "Subject", text: "The Bree Street explosion in Cape Town." },
-      { title: "Focus", text: "An unexpected rupture in the everyday life of the city." },
+      { title: "Brief", text: "A studio’s buildings could only be shown as stills." },
+      { title: "Build", text: "Real-time WebGL architecture with streamed geometry." },
+      { title: "Motion", text: "One unbroken camera path choreographed to scroll." },
     ],
   },
   {
-    name: "GULUVA",
-    type: "AI Cinema",
+    name: "ATELIER 09",
+    type: "E-Commerce",
+    year: "2026",
+    blurb:
+      "A flagship store for an independent fashion house: editorial lookbooks that turn into product pages, with motion and typography doing the selling.",
+    insights: [
+      { title: "Storefront", text: "Collections that read like a magazine, browse like a shop." },
+      { title: "Commerce", text: "Checkout, inventory and fulfilment wired to the catalogue." },
+      { title: "Direction", text: "Art direction, motion and type carried across every page." },
+    ],
+  },
+  {
+    name: "HALCYON",
+    type: "Digital Product",
     year: "2025",
     blurb:
-      "An exploration of sculptural form, African visual identity and imagined cultural expression.",
+      "A booking platform for a collection of small coastal hotels — availability, rooms, dining and experiences in one calm interface.",
     insights: [
-      { title: "Category", text: "AI Art / Sculpture / Cultural Narrative." },
-      { title: "Form", text: "Sculptural form." },
-      { title: "Focus", text: "African visual identity and imagined cultural expression." },
+      { title: "Product", text: "Search, availability and booking in a single flow." },
+      { title: "Platform", text: "Designed and engineered as a custom web application." },
+      { title: "Interface", text: "Quiet, spacious and fast on any connection." },
     ],
   },
   {
-    name: "ANCESTRAL IDENTITY",
-    type: "Culture & Identity",
+    name: "CIRCA",
+    type: "Interactive Archive",
     year: "2025",
     blurb:
-      "An exploration of ancestry, cultural inheritance and the visual language of identity. The work considers the relationship between inherited histories and contemporary African self-representation.",
+      "A digital archive for a photography museum: zoomable collections, commissioned essays and a search that treats images as first-class records.",
     insights: [
-      { title: "Category", text: "AI Art / Culture & Identity." },
-      { title: "Memory", text: "Ancestry and cultural inheritance." },
-      { title: "Focus", text: "Inherited histories and contemporary African self-representation." },
+      { title: "Archive", text: "Thousands of works, catalogued and searchable." },
+      { title: "Interaction", text: "Deep zoom and side-by-side comparison in the browser." },
+      { title: "Access", text: "Built to museum accessibility and preservation standards." },
     ],
   },
   {
-    name: "CITYSCAPE",
-    type: "AI Cinema",
+    name: "KINETIC",
+    type: "Web Experience",
+    year: "2026",
+    blurb:
+      "A type-driven website for a contemporary dance company. Every scroll bends the letterforms the way the choreography bends the stage.",
+    insights: [
+      { title: "Type", text: "Custom letterforms that move with the work." },
+      { title: "Performance", text: "Season dates, films and tickets in one place." },
+      { title: "Motion", text: "Choreography translated into scroll and hover." },
+    ],
+  },
+  {
+    name: "LUMEN",
+    type: "Configurator",
     year: "2025",
     blurb:
-      "A speculative African city, imagined through architecture, modernity and the possibility of future civilizations.",
+      "A real-time lighting configurator: change finish, temperature and room, and watch the light move across the wall as you choose.",
     insights: [
-      { title: "Future", text: "An alternative vision of the African city." },
-      { title: "Built world", text: "Architecture, modernity and possibility." },
-      { title: "Medium", text: "AI art / Afrofuturism." },
+      { title: "Tool", text: "Every option rendered live in the browser." },
+      { title: "Engine", text: "A real-time renderer tuned for catalogue products." },
+      { title: "Commerce", text: "Configurations pass straight into the order." },
     ],
   },
   {
-    name: "TRANSCENDENCE",
-    type: "AI Cinema",
+    name: "MERIDIAN",
+    type: "Product Design",
+    year: "2024",
+    blurb:
+      "A design system and dashboard for a financial planning platform — dense data made quiet, legible and fast.",
+    insights: [
+      { title: "System", text: "One design language across web and app." },
+      { title: "Data", text: "Complex reporting made calm and readable." },
+      { title: "Engineering", text: "Component library shipped with the product team." },
+    ],
+  },
+  {
+    name: "SABLE",
+    type: "E-Commerce",
+    year: "2024",
+    blurb:
+      "Commerce for a fragrance house: a scent finder, layered product storytelling and a checkout that never breaks the mood.",
+    insights: [
+      { title: "Discovery", text: "A scent finder that guides without a salesperson." },
+      { title: "Story", text: "Each fragrance unfolds through notes and images." },
+      { title: "Checkout", text: "Fewer steps, no friction, no noise." },
+    ],
+  },
+  {
+    name: "FIELD NOTES",
+    type: "Editorial Platform",
     year: "2025",
     blurb:
-      "An exploration of transformation and perception, moving between the physical world and imagined existence.",
+      "A publishing platform for a research collective: long-form essays, data-driven maps and a reading experience built for attention.",
     insights: [
-      { title: "Change", text: "Transformation as a way of seeing." },
-      { title: "Threshold", text: "Where physical reality gives way to the imagined." },
-      { title: "Medium", text: "AI art / experimental." },
+      { title: "Publishing", text: "A CMS the editors actually enjoy using." },
+      { title: "Data", text: "Maps and charts drawn directly from research." },
+      { title: "Reading", text: "Typography and pace tuned for long-form." },
     ],
   },
   {
-    name: "MME MOTSWADI",
-    type: "Photography",
-    year: "",
+    name: "HALO",
+    type: "WebGL Study",
+    year: "2024",
     blurb:
-      "A visual exploration of motherhood, womanhood and the significance of maternal identity.",
+      "An experimental web environment and browser playground where type, light and the cursor explore what a web page can feel like.",
     insights: [
-      { title: "Subject", text: "Motherhood and womanhood." },
-      { title: "Perspective", text: "The meaning carried by maternal identity." },
-      { title: "Form", text: "Portraiture / cultural narrative." },
+      { title: "Experiment", text: "An in-house testbed for new interaction ideas." },
+      { title: "Material", text: "Light, glass and honeyed motion in real time." },
+      { title: "Outcome", text: "Techniques proven here find their way into client work." },
     ],
   },
   {
-    name: "UMAMA",
-    type: "Photography",
+    name: "TERRA",
+    type: "Brand & Website",
+    year: "2024",
+    blurb:
+      "Identity and website for a landscape architecture practice, with a living index of projects mapped to place, terrain and season.",
+    insights: [
+      { title: "Identity", text: "A wordmark and system drawn from the terrain itself." },
+      { title: "Index", text: "Projects organised by landscape, climate and season." },
+      { title: "Website", text: "A custom build that gives the drawings room to breathe." },
+    ],
+  },
+  {
+    name: "ORBIT",
+    type: "Web App",
     year: "2023",
     blurb:
-      "An intimate study of motherhood, presence and the emotional language of portraiture.",
+      "A collaborative workspace for creative teams: boards, files and feedback in one place, engineered for speed and calm.",
     insights: [
-      { title: "Presence", text: "An intimate portrait of motherhood." },
-      { title: "Form", text: "Photography / portraiture." },
-      { title: "Language", text: "The emotional weight of a portrait." },
+      { title: "Product", text: "Planning, files and feedback in one workspace." },
+      { title: "Engineering", text: "A custom front end built for instant response." },
+      { title: "Design", text: "Interfaces that stay out of the work’s way." },
     ],
   },
   {
-    name: "SPRINGBOK SERIES",
-    type: "Culture & Identity",
+    name: "NOVA",
+    type: "Interactive Launch",
+    year: "2025",
+    blurb:
+      "A launch experience for a consumer technology brand: a single scrolling narrative with real-time 3D at its centre.",
+    insights: [
+      { title: "Narrative", text: "The announcement told as one continuous scroll." },
+      { title: "3D", text: "The product rendered live at its centre." },
+      { title: "Reach", text: "Built to hold up on launch day traffic." },
+    ],
+  },
+  {
+    name: "ARCADE",
+    type: "Experimental",
     year: "2023",
     blurb:
-      "A photographic series on South African rugby and the cultural symbolism surrounding the Springbok identity.",
+      "A collection of small browser toys and interactive experiments — the studio’s playground for testing new ideas in public.",
     insights: [
-      { title: "Sport", text: "South African rugby." },
-      { title: "Symbol", text: "The Springbok as a cultural identity." },
-      { title: "Form", text: "Photography / sport / culture." },
+      { title: "Play", text: "Small tools, built for the pleasure of making them." },
+      { title: "Prototype", text: "Ideas tested in public, fast and unfinished." },
+      { title: "Craft", text: "Every experiment sharpens the studio’s toolkit." },
     ],
   },
   {
-    name: "NEWFOUND FUTURE",
-    type: "AI Cinema",
-    year: "2023",
+    name: "VESPER",
+    type: "Digital Product",
+    year: "2025",
     blurb:
-      "An inquiry into imagined futures, possibility and the evolving visual language of contemporary African creativity.",
+      "A members’ platform for a private dining club: reservations, events and a members-only editorial layer in one refined app.",
     insights: [
-      { title: "Possibility", text: "Futures not yet fixed." },
-      { title: "Imagination", text: "A space for new visual narratives." },
-      { title: "Medium", text: "AI art / speculative visuals." },
+      { title: "Membership", text: "Joining, profiles and a private members’ area." },
+      { title: "Reservations", text: "Tables, events and waitlists in one flow." },
+      { title: "Editorial", text: "A members-only journal on food and craft." },
     ],
   },
   {
-    name: "THE VALUE OF LIGHT",
-    type: "Photography",
-    year: "2023",
+    name: "STILL / LIFE",
+    type: "Editorial",
+    year: "2024",
     blurb:
-      "An investigation into light and shadow as the building blocks of photographic storytelling—and how illumination, contrast and composition shape an image’s emotional reading.",
+      "A digital magazine on food and place — commissioned photography, bold typography and slow, deliberate motion.",
     insights: [
-      { title: "Light", text: "Illumination gives an image its atmosphere." },
-      { title: "Shadow", text: "Contrast shapes what remains unseen." },
-      { title: "Form", text: "Photography / experimental." },
+      { title: "Format", text: "Essays, profiles and visual stories on food and place." },
+      { title: "Type", text: "A typographic system built for long reading." },
+      { title: "Motion", text: "Quiet transitions that let the writing lead." },
     ],
   },
   {
-    name: "SURFS UP",
-    type: "Photography",
+    name: "DESIGNED WITH INTENT.",
+    type: "Studio / About",
     year: "",
     blurb:
-      "A playful study of movement, colour and the atmosphere of coastal life.",
+      "Aurexis Digital Studio is an independent creative digital studio engineering distinctive digital experiences. We combine design, technology and creative direction to build custom websites, interactive experiences and digital products. From sophisticated interfaces to experimental web environments, we approach every project as an opportunity to explore what the web can become. Designed with intent. Engineered with precision.",
     insights: [
-      { title: "Movement", text: "The energy of the coast in motion." },
-      { title: "Colour", text: "A lively study of coastal colour." },
-      { title: "Form", text: "Photography / lifestyle." },
+      { title: "Studio", text: "An independent creative digital studio engineering distinctive digital experiences." },
+      { title: "Practice", text: "Design, technology and creative direction — custom websites, interactive experiences and digital products." },
+      { title: "Approach", text: "From sophisticated interfaces to experimental web environments, every project is a chance to explore what the web can become." },
     ],
   },
   {
-    name: "PURA VIDA",
-    type: "Photography",
-    year: "2023",
-    blurb:
-      "A photographic study of colour, atmosphere and the beauty found in everyday experience.",
-    insights: [
-      { title: "Atmosphere", text: "A feeling held in light and colour." },
-      { title: "Everyday", text: "Attention to ordinary experience." },
-      { title: "Form", text: "Photography / lifestyle." },
-    ],
-  },
-  {
-    name: "FROZE",
-    type: "Photography",
-    year: "2023",
-    blurb:
-      "An exploration of stillness, form and visual composition.",
-    insights: [
-      { title: "Stillness", text: "A moment held outside of motion." },
-      { title: "Form", text: "Shape and composition in balance." },
-      { title: "Medium", text: "Photography / experimental." },
-    ],
-  },
-  {
-    name: "COMMERCIAL & FASHION",
-    type: "Commercial & Creative Direction",
-    year: "",
-    blurb:
-      "A selection of fashion, portraiture and commissioned visual work, attentive to composition, styling, lighting and the relationship between subject and image.",
-    insights: [
-      { title: "Image", text: "Fashion, portraiture and commissioned work." },
-      { title: "Practice", text: "Composition, styling and lighting." },
-      { title: "Direction", text: "Creative direction for brands, publications and cultural projects." },
-    ],
-  },
-  {
-    name: "FILMMAKING REEL",
-    type: "Moving Image",
-    year: "",
-    blurb:
-      "Moving-image work produced through Eyeris Media Productions, bringing together cinematography, visual storytelling, direction and cinematic composition.",
-    insights: [
-      { title: "Production", text: "Eyeris Media Productions." },
-      { title: "Practice", text: "Cinematography and direction." },
-      { title: "Form", text: "Film / moving image." },
-    ],
-  },
-  {
-    name: "DOCUMENTARY WORK — SEBOKENG",
-    type: "Moving Image",
-    year: "",
-    blurb:
-      "Personal and documentary perspectives connected to Sebokeng: place, people, memory and the relationship between individual experience and collective identity.",
-    insights: [
-      { title: "Origin", text: "Sebokeng, Gauteng." },
-      { title: "Memory", text: "Personal histories within collective identity." },
-      { title: "Form", text: "Documentary / place / people." },
-    ],
-  },
-  {
-    name: "THE IMAGE IS A LANGUAGE.",
-    type: "Artist / About",
-    year: "",
-    blurb:
-      "Born and raised in Sebokeng, Thekiso Mokhele’s visual language is shaped by lived experience, cultural memory and imagination. Moving between photography, filmmaking and artificial intelligence, he approaches image-making as an extension of visual storytelling. His work examines how African identities are represented, remembered and imagined, moving between documentary observation and imagined realities. Rather than replacing artistic practice, AI is another dimension of image-making. He is director at Eyeris Media Productions and is represented by WORLDART Gallery. Reality is only the beginning.",
-    insights: [
-      { title: "Artist", text: "‘I stopped speaking and started creating, people heard my voice.’ ‘AI is another dimension because it references our world but creates what it interprets as us.’" },
-      { title: "Representation", text: "Represented by WORLDART Gallery in Cape Town. Works include Guluva, Ancestral Identity and Transcendence." },
-      { title: "Recognition", text: "Featured at the HEAT Winter Arts Festival 2025 at Alliance Française. Director at Eyeris Media Productions." }
-    ],
-  },
-  {
-    name: "LET’S MAKE SOMETHING THAT MATTERS.",
+    name: "START A PROJECT.",
     type: "Contact / Enquiries",
     year: "",
     blurb:
-      "For creative collaborations, commissions, exhibitions, visual direction, filmmaking and professional enquiries.",
-    contactUrl: "https://www.instagram.com/thekiso_mokhele/",
+      "Have a website, interactive experience or digital product in mind? Tell us what you are building and we will take it from there.",
+    contactUrl: "mailto:hello@aurexis.studio",
     insights: [
-      { title: "Representation", text: "WORLDART Gallery, Cape Town." },
-      { title: "Production", text: "Eyeris Media Productions." },
-      { title: "Enquiries", text: "Creative collaborations, commissions, exhibitions, visual direction and filmmaking." },
+      { title: "Enquiries", text: "New projects, collaborations and commissions." },
+      { title: "Services", text: "Custom websites, interactive experiences and digital products." },
+      { title: "Contact", text: "Write to hello@aurexis.studio and tell us about the project." },
     ],
   },
 ];

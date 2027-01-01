@@ -3995,10 +3995,10 @@ export default function Carousel() {
                 }}
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Visit Thekiso Mokhele on Instagram"
+                aria-label="Email Aurexis Digital Studio"
                 hidden
               >
-                Instagram — @thekiso_mokhele
+                Email — hello@aurexis.studio
               </a>
             </div>
 
